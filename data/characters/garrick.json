@@ -1,0 +1,17 @@
+{
+  "name": "Garrick",
+  "race": "Human",
+  "class": "Fighter",
+  "level": 5,
+  "proficiency_bonus": 3,
+  "abilities": {"STR": 16, "DEX": 12, "CON": 14, "INT": 10, "WIS": 12, "CHA": 8},
+  "hp_max": 44,
+  "hp_current": 44,
+  "armor": ["Chain mail", "Shield"],
+  "armor_class": 18,
+  "speed": 30,
+  "weapons": ["Longsword", "Javelin (4)"],
+  "gold": 120,
+  "conditions": [],
+  "exhaustion": 0
+}
