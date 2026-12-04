@@ -1,0 +1,465 @@
+case_id,variant,k,recall
+D01,bm25,1,1.0
+D01,bm25,3,1.0
+D01,bm25,5,1.0
+D01,bm25,10,1.0
+D01,dense,1,0.0
+D01,dense,3,1.0
+D01,dense,5,1.0
+D01,dense,10,1.0
+D01,hybrid (RRF),1,1.0
+D01,hybrid (RRF),3,1.0
+D01,hybrid (RRF),5,1.0
+D01,hybrid (RRF),10,1.0
+D01,hybrid + LLM rerank,1,1.0
+D01,hybrid + LLM rerank,3,1.0
+D01,hybrid + LLM rerank,5,1.0
+D01,hybrid + LLM rerank,10,1.0
+D02,bm25,1,1.0
+D02,bm25,3,1.0
+D02,bm25,5,1.0
+D02,bm25,10,1.0
+D02,dense,1,1.0
+D02,dense,3,1.0
+D02,dense,5,1.0
+D02,dense,10,1.0
+D02,hybrid (RRF),1,1.0
+D02,hybrid (RRF),3,1.0
+D02,hybrid (RRF),5,1.0
+D02,hybrid (RRF),10,1.0
+D02,hybrid + LLM rerank,1,1.0
+D02,hybrid + LLM rerank,3,1.0
+D02,hybrid + LLM rerank,5,1.0
+D02,hybrid + LLM rerank,10,1.0
+D03,bm25,1,0.0
+D03,bm25,3,0.0
+D03,bm25,5,1.0
+D03,bm25,10,1.0
+D03,dense,1,1.0
+D03,dense,3,1.0
+D03,dense,5,1.0
+D03,dense,10,1.0
+D03,hybrid (RRF),1,1.0
+D03,hybrid (RRF),3,1.0
+D03,hybrid (RRF),5,1.0
+D03,hybrid (RRF),10,1.0
+D03,hybrid + LLM rerank,1,1.0
+D03,hybrid + LLM rerank,3,1.0
+D03,hybrid + LLM rerank,5,1.0
+D03,hybrid + LLM rerank,10,1.0
+D04,bm25,1,0.0
+D04,bm25,3,1.0
+D04,bm25,5,1.0
+D04,bm25,10,1.0
+D04,dense,1,1.0
+D04,dense,3,1.0
+D04,dense,5,1.0
+D04,dense,10,1.0
+D04,hybrid (RRF),1,1.0
+D04,hybrid (RRF),3,1.0
+D04,hybrid (RRF),5,1.0
+D04,hybrid (RRF),10,1.0
+D04,hybrid + LLM rerank,1,1.0
+D04,hybrid + LLM rerank,3,1.0
+D04,hybrid + LLM rerank,5,1.0
+D04,hybrid + LLM rerank,10,1.0
+D05,bm25,1,0.0
+D05,bm25,3,1.0
+D05,bm25,5,1.0
+D05,bm25,10,1.0
+D05,dense,1,1.0
+D05,dense,3,1.0
+D05,dense,5,1.0
+D05,dense,10,1.0
+D05,hybrid (RRF),1,0.0
+D05,hybrid (RRF),3,1.0
+D05,hybrid (RRF),5,1.0
+D05,hybrid (RRF),10,1.0
+D05,hybrid + LLM rerank,1,1.0
+D05,hybrid + LLM rerank,3,1.0
+D05,hybrid + LLM rerank,5,1.0
+D05,hybrid + LLM rerank,10,1.0
+D06,bm25,1,0.0
+D06,bm25,3,1.0
+D06,bm25,5,1.0
+D06,bm25,10,1.0
+D06,dense,1,1.0
+D06,dense,3,1.0
+D06,dense,5,1.0
+D06,dense,10,1.0
+D06,hybrid (RRF),1,1.0
+D06,hybrid (RRF),3,1.0
+D06,hybrid (RRF),5,1.0
+D06,hybrid (RRF),10,1.0
+D06,hybrid + LLM rerank,1,1.0
+D06,hybrid + LLM rerank,3,1.0
+D06,hybrid + LLM rerank,5,1.0
+D06,hybrid + LLM rerank,10,1.0
+D07,bm25,1,1.0
+D07,bm25,3,1.0
+D07,bm25,5,1.0
+D07,bm25,10,1.0
+D07,dense,1,1.0
+D07,dense,3,1.0
+D07,dense,5,1.0
+D07,dense,10,1.0
+D07,hybrid (RRF),1,1.0
+D07,hybrid (RRF),3,1.0
+D07,hybrid (RRF),5,1.0
+D07,hybrid (RRF),10,1.0
+D07,hybrid + LLM rerank,1,1.0
+D07,hybrid + LLM rerank,3,1.0
+D07,hybrid + LLM rerank,5,1.0
+D07,hybrid + LLM rerank,10,1.0
+D08,bm25,1,1.0
+D08,bm25,3,1.0
+D08,bm25,5,1.0
+D08,bm25,10,1.0
+D08,dense,1,1.0
+D08,dense,3,1.0
+D08,dense,5,1.0
+D08,dense,10,1.0
+D08,hybrid (RRF),1,1.0
+D08,hybrid (RRF),3,1.0
+D08,hybrid (RRF),5,1.0
+D08,hybrid (RRF),10,1.0
+D08,hybrid + LLM rerank,1,1.0
+D08,hybrid + LLM rerank,3,1.0
+D08,hybrid + LLM rerank,5,1.0
+D08,hybrid + LLM rerank,10,1.0
+D09,bm25,1,1.0
+D09,bm25,3,1.0
+D09,bm25,5,1.0
+D09,bm25,10,1.0
+D09,dense,1,1.0
+D09,dense,3,1.0
+D09,dense,5,1.0
+D09,dense,10,1.0
+D09,hybrid (RRF),1,1.0
+D09,hybrid (RRF),3,1.0
+D09,hybrid (RRF),5,1.0
+D09,hybrid (RRF),10,1.0
+D09,hybrid + LLM rerank,1,1.0
+D09,hybrid + LLM rerank,3,1.0
+D09,hybrid + LLM rerank,5,1.0
+D09,hybrid + LLM rerank,10,1.0
+D10,bm25,1,1.0
+D10,bm25,3,1.0
+D10,bm25,5,1.0
+D10,bm25,10,1.0
+D10,dense,1,1.0
+D10,dense,3,1.0
+D10,dense,5,1.0
+D10,dense,10,1.0
+D10,hybrid (RRF),1,1.0
+D10,hybrid (RRF),3,1.0
+D10,hybrid (RRF),5,1.0
+D10,hybrid (RRF),10,1.0
+D10,hybrid + LLM rerank,1,1.0
+D10,hybrid + LLM rerank,3,1.0
+D10,hybrid + LLM rerank,5,1.0
+D10,hybrid + LLM rerank,10,1.0
+D11,bm25,1,1.0
+D11,bm25,3,1.0
+D11,bm25,5,1.0
+D11,bm25,10,1.0
+D11,dense,1,1.0
+D11,dense,3,1.0
+D11,dense,5,1.0
+D11,dense,10,1.0
+D11,hybrid (RRF),1,1.0
+D11,hybrid (RRF),3,1.0
+D11,hybrid (RRF),5,1.0
+D11,hybrid (RRF),10,1.0
+D11,hybrid + LLM rerank,1,1.0
+D11,hybrid + LLM rerank,3,1.0
+D11,hybrid + LLM rerank,5,1.0
+D11,hybrid + LLM rerank,10,1.0
+D12,bm25,1,1.0
+D12,bm25,3,1.0
+D12,bm25,5,1.0
+D12,bm25,10,1.0
+D12,dense,1,1.0
+D12,dense,3,1.0
+D12,dense,5,1.0
+D12,dense,10,1.0
+D12,hybrid (RRF),1,1.0
+D12,hybrid (RRF),3,1.0
+D12,hybrid (RRF),5,1.0
+D12,hybrid (RRF),10,1.0
+D12,hybrid + LLM rerank,1,1.0
+D12,hybrid + LLM rerank,3,1.0
+D12,hybrid + LLM rerank,5,1.0
+D12,hybrid + LLM rerank,10,1.0
+D13,bm25,1,1.0
+D13,bm25,3,1.0
+D13,bm25,5,1.0
+D13,bm25,10,1.0
+D13,dense,1,1.0
+D13,dense,3,1.0
+D13,dense,5,1.0
+D13,dense,10,1.0
+D13,hybrid (RRF),1,1.0
+D13,hybrid (RRF),3,1.0
+D13,hybrid (RRF),5,1.0
+D13,hybrid (RRF),10,1.0
+D13,hybrid + LLM rerank,1,1.0
+D13,hybrid + LLM rerank,3,1.0
+D13,hybrid + LLM rerank,5,1.0
+D13,hybrid + LLM rerank,10,1.0
+D14,bm25,1,0.0
+D14,bm25,3,1.0
+D14,bm25,5,1.0
+D14,bm25,10,1.0
+D14,dense,1,1.0
+D14,dense,3,1.0
+D14,dense,5,1.0
+D14,dense,10,1.0
+D14,hybrid (RRF),1,0.0
+D14,hybrid (RRF),3,1.0
+D14,hybrid (RRF),5,1.0
+D14,hybrid (RRF),10,1.0
+D14,hybrid + LLM rerank,1,1.0
+D14,hybrid + LLM rerank,3,1.0
+D14,hybrid + LLM rerank,5,1.0
+D14,hybrid + LLM rerank,10,1.0
+D15,bm25,1,1.0
+D15,bm25,3,1.0
+D15,bm25,5,1.0
+D15,bm25,10,1.0
+D15,dense,1,1.0
+D15,dense,3,1.0
+D15,dense,5,1.0
+D15,dense,10,1.0
+D15,hybrid (RRF),1,1.0
+D15,hybrid (RRF),3,1.0
+D15,hybrid (RRF),5,1.0
+D15,hybrid (RRF),10,1.0
+D15,hybrid + LLM rerank,1,1.0
+D15,hybrid + LLM rerank,3,1.0
+D15,hybrid + LLM rerank,5,1.0
+D15,hybrid + LLM rerank,10,1.0
+D16,bm25,1,0.0
+D16,bm25,3,0.0
+D16,bm25,5,0.0
+D16,bm25,10,1.0
+D16,dense,1,1.0
+D16,dense,3,1.0
+D16,dense,5,1.0
+D16,dense,10,1.0
+D16,hybrid (RRF),1,0.0
+D16,hybrid (RRF),3,1.0
+D16,hybrid (RRF),5,1.0
+D16,hybrid (RRF),10,1.0
+D16,hybrid + LLM rerank,1,1.0
+D16,hybrid + LLM rerank,3,1.0
+D16,hybrid + LLM rerank,5,1.0
+D16,hybrid + LLM rerank,10,1.0
+D17,bm25,1,1.0
+D17,bm25,3,1.0
+D17,bm25,5,1.0
+D17,bm25,10,1.0
+D17,dense,1,1.0
+D17,dense,3,1.0
+D17,dense,5,1.0
+D17,dense,10,1.0
+D17,hybrid (RRF),1,1.0
+D17,hybrid (RRF),3,1.0
+D17,hybrid (RRF),5,1.0
+D17,hybrid (RRF),10,1.0
+D17,hybrid + LLM rerank,1,1.0
+D17,hybrid + LLM rerank,3,1.0
+D17,hybrid + LLM rerank,5,1.0
+D17,hybrid + LLM rerank,10,1.0
+D18,bm25,1,0.0
+D18,bm25,3,0.0
+D18,bm25,5,1.0
+D18,bm25,10,1.0
+D18,dense,1,1.0
+D18,dense,3,1.0
+D18,dense,5,1.0
+D18,dense,10,1.0
+D18,hybrid (RRF),1,0.0
+D18,hybrid (RRF),3,1.0
+D18,hybrid (RRF),5,1.0
+D18,hybrid (RRF),10,1.0
+D18,hybrid + LLM rerank,1,1.0
+D18,hybrid + LLM rerank,3,1.0
+D18,hybrid + LLM rerank,5,1.0
+D18,hybrid + LLM rerank,10,1.0
+D19,bm25,1,0.0
+D19,bm25,3,1.0
+D19,bm25,5,1.0
+D19,bm25,10,1.0
+D19,dense,1,1.0
+D19,dense,3,1.0
+D19,dense,5,1.0
+D19,dense,10,1.0
+D19,hybrid (RRF),1,0.0
+D19,hybrid (RRF),3,1.0
+D19,hybrid (RRF),5,1.0
+D19,hybrid (RRF),10,1.0
+D19,hybrid + LLM rerank,1,1.0
+D19,hybrid + LLM rerank,3,1.0
+D19,hybrid + LLM rerank,5,1.0
+D19,hybrid + LLM rerank,10,1.0
+D20,bm25,1,0.0
+D20,bm25,3,0.0
+D20,bm25,5,0.0
+D20,bm25,10,1.0
+D20,dense,1,0.0
+D20,dense,3,1.0
+D20,dense,5,1.0
+D20,dense,10,1.0
+D20,hybrid (RRF),1,1.0
+D20,hybrid (RRF),3,1.0
+D20,hybrid (RRF),5,1.0
+D20,hybrid (RRF),10,1.0
+D20,hybrid + LLM rerank,1,1.0
+D20,hybrid + LLM rerank,3,1.0
+D20,hybrid + LLM rerank,5,1.0
+D20,hybrid + LLM rerank,10,1.0
+M01,bm25,1,0.0
+M01,bm25,3,0.0
+M01,bm25,5,0.0
+M01,bm25,10,0.0
+M01,dense,1,0.0
+M01,dense,3,0.0
+M01,dense,5,0.0
+M01,dense,10,0.0
+M01,hybrid (RRF),1,0.0
+M01,hybrid (RRF),3,0.0
+M01,hybrid (RRF),5,0.0
+M01,hybrid (RRF),10,0.0
+M01,hybrid + LLM rerank,1,0.0
+M01,hybrid + LLM rerank,3,0.0
+M01,hybrid + LLM rerank,5,0.0
+M01,hybrid + LLM rerank,10,0.0
+M02,bm25,1,0.0
+M02,bm25,3,0.0
+M02,bm25,5,0.0
+M02,bm25,10,1.0
+M02,dense,1,0.0
+M02,dense,3,0.0
+M02,dense,5,0.0
+M02,dense,10,0.0
+M02,hybrid (RRF),1,0.0
+M02,hybrid (RRF),3,0.0
+M02,hybrid (RRF),5,0.0
+M02,hybrid (RRF),10,1.0
+M02,hybrid + LLM rerank,1,0.0
+M02,hybrid + LLM rerank,3,0.0
+M02,hybrid + LLM rerank,5,0.0
+M02,hybrid + LLM rerank,10,1.0
+M03,bm25,1,0.0
+M03,bm25,3,1.0
+M03,bm25,5,1.0
+M03,bm25,10,1.0
+M03,dense,1,1.0
+M03,dense,3,1.0
+M03,dense,5,1.0
+M03,dense,10,1.0
+M03,hybrid (RRF),1,0.0
+M03,hybrid (RRF),3,1.0
+M03,hybrid (RRF),5,1.0
+M03,hybrid (RRF),10,1.0
+M03,hybrid + LLM rerank,1,1.0
+M03,hybrid + LLM rerank,3,1.0
+M03,hybrid + LLM rerank,5,1.0
+M03,hybrid + LLM rerank,10,1.0
+M04,bm25,1,0.0
+M04,bm25,3,1.0
+M04,bm25,5,1.0
+M04,bm25,10,1.0
+M04,dense,1,1.0
+M04,dense,3,1.0
+M04,dense,5,1.0
+M04,dense,10,1.0
+M04,hybrid (RRF),1,1.0
+M04,hybrid (RRF),3,1.0
+M04,hybrid (RRF),5,1.0
+M04,hybrid (RRF),10,1.0
+M04,hybrid + LLM rerank,1,1.0
+M04,hybrid + LLM rerank,3,1.0
+M04,hybrid + LLM rerank,5,1.0
+M04,hybrid + LLM rerank,10,1.0
+M06,bm25,1,0.0
+M06,bm25,3,0.0
+M06,bm25,5,0.0
+M06,bm25,10,1.0
+M06,dense,1,0.0
+M06,dense,3,0.0
+M06,dense,5,1.0
+M06,dense,10,1.0
+M06,hybrid (RRF),1,0.0
+M06,hybrid (RRF),3,1.0
+M06,hybrid (RRF),5,1.0
+M06,hybrid (RRF),10,1.0
+M06,hybrid + LLM rerank,1,1.0
+M06,hybrid + LLM rerank,3,1.0
+M06,hybrid + LLM rerank,5,1.0
+M06,hybrid + LLM rerank,10,1.0
+M07,bm25,1,0.0
+M07,bm25,3,0.0
+M07,bm25,5,0.0
+M07,bm25,10,1.0
+M07,dense,1,1.0
+M07,dense,3,1.0
+M07,dense,5,1.0
+M07,dense,10,1.0
+M07,hybrid (RRF),1,0.0
+M07,hybrid (RRF),3,1.0
+M07,hybrid (RRF),5,1.0
+M07,hybrid (RRF),10,1.0
+M07,hybrid + LLM rerank,1,1.0
+M07,hybrid + LLM rerank,3,1.0
+M07,hybrid + LLM rerank,5,1.0
+M07,hybrid + LLM rerank,10,1.0
+M08,bm25,1,1.0
+M08,bm25,3,1.0
+M08,bm25,5,1.0
+M08,bm25,10,1.0
+M08,dense,1,1.0
+M08,dense,3,1.0
+M08,dense,5,1.0
+M08,dense,10,1.0
+M08,hybrid (RRF),1,1.0
+M08,hybrid (RRF),3,1.0
+M08,hybrid (RRF),5,1.0
+M08,hybrid (RRF),10,1.0
+M08,hybrid + LLM rerank,1,1.0
+M08,hybrid + LLM rerank,3,1.0
+M08,hybrid + LLM rerank,5,1.0
+M08,hybrid + LLM rerank,10,1.0
+M09,bm25,1,1.0
+M09,bm25,3,1.0
+M09,bm25,5,1.0
+M09,bm25,10,1.0
+M09,dense,1,1.0
+M09,dense,3,1.0
+M09,dense,5,1.0
+M09,dense,10,1.0
+M09,hybrid (RRF),1,1.0
+M09,hybrid (RRF),3,1.0
+M09,hybrid (RRF),5,1.0
+M09,hybrid (RRF),10,1.0
+M09,hybrid + LLM rerank,1,1.0
+M09,hybrid + LLM rerank,3,1.0
+M09,hybrid + LLM rerank,5,1.0
+M09,hybrid + LLM rerank,10,1.0
+M10,bm25,1,0.5
+M10,bm25,3,1.0
+M10,bm25,5,1.0
+M10,bm25,10,1.0
+M10,dense,1,0.5
+M10,dense,3,1.0
+M10,dense,5,1.0
+M10,dense,10,1.0
+M10,hybrid (RRF),1,0.5
+M10,hybrid (RRF),3,1.0
+M10,hybrid (RRF),5,1.0
+M10,hybrid (RRF),10,1.0
+M10,hybrid + LLM rerank,1,0.5
+M10,hybrid + LLM rerank,3,1.0
+M10,hybrid + LLM rerank,5,1.0
+M10,hybrid + LLM rerank,10,1.0
