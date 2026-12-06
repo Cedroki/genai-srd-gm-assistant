@@ -1,6 +1,6 @@
 # Assistant du Maître du jeu : un système génératif qui se mesure
 
-**Parcours Texte** · IA générative, DATA&IA APP, ECE · Cédric Gourhant et [binôme] · décembre 2026
+**Parcours Texte** · IA générative, DATA&IA APP, ECE · Cédric Gourhant, Hugo Tsang et Axel Thoumyre · décembre 2026
 Dépôt : code, `README.md`, `eval.py`, `results.csv` (une ligne par essai). Tous les chiffres ci-dessous sont
 recalculés par `python eval.py report` (run `20261204-193522`) et `python eval.py retrieval`.
 

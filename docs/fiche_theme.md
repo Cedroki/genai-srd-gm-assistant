@@ -1,6 +1,6 @@
 # Fiche de thème — « Assistant du Maître du jeu » (SRD 5.1)
 
-**Parcours :** Texte (LLM, RAG, agent) · **Équipe :** Cédric Gourhant + binôme · **Date :** 6 décembre 2026
+**Parcours :** Texte (LLM, RAG, agent) · **Équipe :** Cédric Gourhant, Hugo Tsang, Axel Thoumyre · **Date :** 6 décembre 2026
 
 ## Thème et utilisateur visé
 Un assistant de règles pour le Maître du jeu (MJ) d'une partie de jeu de rôle sur table (5e édition, règles libres SRD 5.1).
@@ -8,7 +8,7 @@ Utilisateur visé : un MJ débutant qui, en pleine partie, doit retrouver vite u
 les fiches des personnages, sans ouvrir 400 pages de règles.
 
 ## Données
-| | |
+| Élément | Détail |
 |---|---|
 | Source | *System Reference Document 5.1*, Wizards of the Coast, version Markdown « SRD 5.1 reForged » (github.com/oldmanumby/dnd.srd.5.1, commit `cecde94`) |
 | Licence | **Creative Commons Attribution 4.0 (CC BY 4.0)**, attribution dans `data/corpus/Legal.md` |
@@ -25,6 +25,7 @@ demander une précision si la question est ambiguë (« Combien de PV a le drago
 
 ## Critères de réussite visés (chiffrés)
 Sur le jeu de test de 40 cas (20 avec réponse, 10 multi-étapes, 5 sans réponse, 5 ambigus), 3 essais par cas :
+
 - exactitude ≥ **85 %** sur les cas avec réponse au niveau 2 (contre le niveau 0 comme référence) ;
 - **Recall@5 ≥ 90 %** des passages attendus (niveau 1) ;
 - abstention correcte ≥ **80 %** sur les cas sans réponse ;
