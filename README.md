@@ -31,6 +31,15 @@ python app.py --level 3           # démo interactive (/level N pour changer de 
 
 Aucun GPU n'est nécessaire. Le coût de l'API est mesuré à chaque appel et déclaré dans `reports/results.md`.
 
+## Tests unitaires
+
+Des tests hors-ligne (sans clé API) couvrent le texte, BM25, les dés, la calculatrice et les fiches :
+
+```bash
+pip install -r requirements-dev.txt
+python -m pytest -q
+```
+
 ## Organisation
 
 ```
