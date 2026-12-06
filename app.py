@@ -33,7 +33,11 @@ def main():
         if q == "/quit":
             break
         if q.startswith("/level"):
-            level = int(q.split()[1])
+            parts = q.split()
+            if len(parts) != 2 or not parts[1].isdigit() or int(parts[1]) not in LEVELS:
+                print("usage: /level N  (N between 0 and 3)")
+                continue
+            level = int(parts[1])
             history = []
             print(f"switched to level {level}")
             continue
