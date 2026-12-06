@@ -3,3 +3,8 @@ __pycache__/
 *.pyc
 .venv/
 cache/
+.pytest_cache/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
