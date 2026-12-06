@@ -2,7 +2,7 @@
 
   python app.py            # level 3 by default
   python app.py --level 1
-Commands inside the chat: /level N to switch level, /quit to leave.
+Commands inside the chat: /level N to switch level, /help, /quit to leave.
 Character sheets are modified in data/characters/ only after you type 'y'.
 """
 import argparse
@@ -32,6 +32,11 @@ def main():
             continue
         if q == "/quit":
             break
+        if q == "/help":
+            print("/level N  switch level (0-3)
+/help     show this help
+/quit     leave")
+            continue
         if q.startswith("/level"):
             parts = q.split()
             if len(parts) != 2 or not parts[1].isdigit() or int(parts[1]) not in LEVELS:
