@@ -13,6 +13,12 @@ mesurés avec le même protocole :
 
 Rapport : [`docs/rapport.md`](docs/rapport.md) · Fiche de thème : [`docs/fiche_theme.md`](docs/fiche_theme.md) ·
 Chiffres : [`reports/results.md`](reports/results.md) (généré par `eval.py`).
+Architecture du package : [`docs/architecture.md`](docs/architecture.md).
+
+## Prérequis
+
+* Python 3.10 ou plus récent (le code utilise la syntaxe `X | None`).
+* Une clé API OpenAI (`OPENAI_API_KEY`) pour l'indexation, l'évaluation et la démo.
 
 ## Tout relancer
 
@@ -30,6 +36,34 @@ python app.py --level 3           # démo interactive (/level N pour changer de 
 ```
 
 Aucun GPU n'est nécessaire. Le coût de l'API est mesuré à chaque appel et déclaré dans `reports/results.md`.
+
+## Exemple d'utilisation
+
+```text
+$ python app.py --level 1
+> Quel est le niveau du sort Boule de feu ?
+Boule de feu est un sort de niveau 3 [1]. ...
+> /level 2
+> Combien de dégâts moyens fait 8d6 ?
+```
+
+Les niveaux 2 et 3 peuvent aussi lire une fiche (`Garrick`, `Elara`) ou la modifier après confirmation.
+
+## Tests
+
+Les tests unitaires n'appellent pas l'API OpenAI :
+
+```bash
+pip install -r requirements-dev.txt
+python -m pytest
+```
+
+## Dépannage
+
+| Message | Cause | Solution |
+|---|---|---|
+| `OPENAI_API_KEY missing` | fichier `.env` absent | copier `.env.example` vers `.env` et renseigner la clé |
+| `Index missing: run python -m srdgm.ingest first` | index non construit | lancer `python -m srdgm.ingest` |
 
 ## Organisation
 

@@ -1,0 +1,3 @@
+# Dependances de developpement (tests)
+-r requirements.txt
+pytest
