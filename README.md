@@ -33,7 +33,7 @@ Aucun GPU n'est nécessaire. Le coût de l'API est mesuré à chaque appel et d�
 
 ## Tests unitaires
 
-Des tests hors-ligne (sans clé API) couvrent le texte, BM25, les dés, la calculatrice et les fiches :
+Des tests hors-ligne (sans clé API) couvrent le texte, BM25, RRF, le découpage, les dés, la calculatrice et les fiches :
 
 ```bash
 pip install -r requirements-dev.txt
