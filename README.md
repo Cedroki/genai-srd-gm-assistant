@@ -40,6 +40,8 @@ pip install -r requirements-dev.txt
 python -m pytest -q
 ```
 
+Les mêmes tests tournent automatiquement sur GitHub Actions (`.github/workflows/tests.yml`).
+
 ## Organisation
 
 ```
