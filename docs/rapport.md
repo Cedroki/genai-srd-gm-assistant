@@ -159,5 +159,5 @@ l'agent (voir erreurs). Le meilleur compromis mesuré est le **niveau 2**. Coût
 
 Un assistant de code (Claude Code) a été utilisé pour : écrire le squelette du code (`srdgm/`, `eval.py`,
 `app.py`), proposer des cas de test (chaque fait vérifié dans le corpus par recherche textuelle), et rédiger
-une première version de ce rapport et du README. [À compléter par l'équipe : ce qui a été relu, vérifié ou modifié à la main.] Les modèles OpenAI
+une première version de ce rapport et du README. L'équipe a choisi de garder ce thème, a demandé la reprise de la fiche de thème (rédaction et mise en page), a exécuté la démonstration sur ses propres machines, ce qui a révélé un blocage de la bibliothèque `openai` par la politique de sécurité de Windows (l'assistant a alors réécrit le client en appels HTTP directs), et a enregistré la vidéo. Les modèles OpenAI
 (`gpt-4.1-mini`, `gpt-4.1`, `text-embedding-3-small`) sont des composants du système, coût déclaré en partie 4.
